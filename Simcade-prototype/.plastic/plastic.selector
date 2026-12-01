@@ -1,0 +1,4 @@
+repository "Simcade-prototype/Simcade-prototype@3574354929918@cloud"
+  path "/"
+    br "/main"
+    co "/main"

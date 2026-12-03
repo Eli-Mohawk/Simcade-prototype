@@ -14,7 +14,7 @@ Testing to see if an inverse gravity scene would be fun, where instead of dodgin
 The player goals are to survive for as long as possible without hitting an obstacle or the camera.  
 
 ## Controls
-| Player | Input | Action|
+| Player | Input | Action |
 | Player | A | Move Left |
 | Player | D | Move Right |
 | Player | Spacebar | Small Boosts Downwards |

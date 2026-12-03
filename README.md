@@ -11,7 +11,7 @@ To move back and forth to dodge the obstacles as you are pulled to the top of th
 Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
 
 ## Player Goals
-The player goals are to survive for as long as possible without hitting an obstacle or the any part of the top of the screen. 
+The player goals are to survive for as long as possible without hitting an obstacle or any part of the top of the screen. 
 
 ## Controls
 | Player | Input | Action |

@@ -3,9 +3,12 @@
 **Group members:** Nathan Reid, Eli Poag, Jack Yeilding
 
 ## Main Game Mechanic
-To move back and forth to dodge the obstacles as you are pulled to the top of the screen.
+Using the WASD keys to dodge the obstacles as you are pulled to the top of the screen.
 
 ## The Design Rationale
+This Simcade Prototype is designed around using the WASD keys to navigate around obstacles to survive for as long as possible. The obstacles naturally get more bigger as it procedurally generates more as you survive over time until you hit the top of the screen.
+
+Using the Wasd keys and dodging the obstacles is the main game mechanic because players will need to judge where to move because if they are hit, they get pushed closer to the top of the screen.
 
 ## Objective Statement
 Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
@@ -17,12 +20,11 @@ The player goals are to survive for as long as possible without hitting an obsta
 | Player | Input | Action |
 |---|---|---|
 | Player | W | Move Forward |
-| Player | S | Move Back |
 | Player | A | Move Left |
+| Player | S | Move Back |
 | Player | D | Move Right |
 | Player | Spacebar | Small Boosts Downwards |
 
-**Note:** The small boost provided by the spacebar may come later if needed.
 
 
 ## How To Play

@@ -3,7 +3,7 @@
 **Group members:** Nathan Reid, Eli Poag, Jack Yeilding
 
 ## Main Game Mechanic
-To move back and forth to dodge the obstacles
+To move back and forth to dodge the obstacles as you are pulled to the top of the screen.
 
 ## The Design Rationale
 
@@ -11,7 +11,7 @@ To move back and forth to dodge the obstacles
 Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
 
 ## Player Goals
-The player goals are to survive for as long as possible without hitting an obstacle or the camera.  
+The player goals are to survive for as long as possible without hitting an obstacle or the any part of the top of the screen. 
 
 ## Controls
 | Player | Input | Action |
@@ -19,6 +19,8 @@ The player goals are to survive for as long as possible without hitting an obsta
 | Player | A | Move Left |
 | Player | D | Move Right |
 | Player | Spacebar | Small Boosts Downwards |
+
+**Note:** The small boost provided by the spacebar may come later if needed.
 
 
 ## How To Play

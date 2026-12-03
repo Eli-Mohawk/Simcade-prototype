@@ -29,6 +29,9 @@ The player goals are to survive for as long as possible without hitting an obsta
 The player uses A and D to move left and right and if the player gets too close to an obstalce or the camera as they are being pulled towards the screen, they can use the spacebar to do small boosts downwards or a small boost away from the screen.
 
 ## Gameplay
+The gameplay is where you move around obstacles like chairs or laptops to avoid going up to the top of the screen. 
+
+The goal is to survive for as long as possible before the game ends.
 
 ## Level Design
 

@@ -16,6 +16,8 @@ The player goals are to survive for as long as possible without hitting an obsta
 ## Controls
 | Player | Input | Action |
 |---|---|---|
+| Player | W | Move Forward |
+| Player | S | Move Back |
 | Player | A | Move Left |
 | Player | D | Move Right |
 | Player | Spacebar | Small Boosts Downwards |

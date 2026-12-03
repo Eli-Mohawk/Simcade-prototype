@@ -25,7 +25,7 @@ The player uses A and D to move left and right and if the player gets too close 
 ## Level Design
 
 ## Game Updates
-**December 2* Eli: Added a basic movement,camera, score, and gravity system.
+- **December 2** Eli: Added a basic movement,camera, score, and gravity system.
 
 ## Game Engine
 

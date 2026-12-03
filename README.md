@@ -41,3 +41,12 @@ The player uses A and D to move left and right and if the player gets too close 
 - **Unity Version:** 2022.3.62f2
 
 ## Asset/Citations
+- Laptop
+- Wooden Crate
+- Chairs/Table
+- Metal Locker
+- Small Car
+- Big Oak Tree
+- Truck
+- Gas Station
+- Apartment Building

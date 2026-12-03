@@ -1,6 +1,6 @@
 # Simcade-prototype
 
-**Group members:** Nather R, Eli Poag, Jack Yeilding
+**Group members:** Nathan Reid, Eli Poag, Jack Yeilding
 
 ## Main Game Mechanic
 To move back and forth to dodge the obstacles
@@ -30,5 +30,7 @@ The player uses A and D to move left and right and if the player gets too close 
 - **December 2** Eli: Added a basic movement,camera, score, and gravity system.
 
 ## Game Engine
+**Engine:** Unity
+**Unity Version:** 2022.3.62f2
 
 ## Asset/Citations

@@ -19,6 +19,7 @@ The player goals are to survive for as long as possible without hitting an obsta
 | Player | D | Move Right |
 | Player | Spacebar | Small Boosts Downwards |
 
+
 ## How To Play
 The player uses A and D to move left and right and if the player gets too close to an obstalce or the camera as they are being pulled towards the screen, they can use the spacebar to do small boosts downwards or a small boost away from the screen.
 

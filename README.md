@@ -3,10 +3,12 @@
 **Group members:** Nather R, Eli Poag, Jack Yeilding
 
 ## Main Game Mechanic
+To move back and forth to dodge the obstacles
 
 ## The Design Rationale
 
 ## Objective Statement
+Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
 
 ## Player Goals
 The player goals are to survive for as long as possible without hitting an obstacle or the camera.  

@@ -10,6 +10,8 @@ This Simcade Prototype is designed around using the WASD keys to navigate around
 
 Using the Wasd keys and dodging the obstacles is the main game mechanic because players will need to judge where to move because if they are hit, they get pushed closer to the top of the screen.
 
+## Metrics Research and References
+
 ## Objective Statement
 Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
 

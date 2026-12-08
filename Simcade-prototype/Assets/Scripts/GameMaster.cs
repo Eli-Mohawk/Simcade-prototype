@@ -8,7 +8,7 @@ public class GameMaster : MonoBehaviour
 {
     // variables for object gravity
     private GameObject[] objects;
-    private float gravity = 250f;
+    private float gravity = 4.5f;
 
     #region ScoreVariables
     // components

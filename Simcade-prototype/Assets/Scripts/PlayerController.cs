@@ -6,17 +6,22 @@ using UnityEngine;
 
 public class PlayerController: MonoBehaviour
 {
+    // components
     private Rigidbody rb;
     [SerializeField] Camera playerCam;
+    private GameMaster gm;
 
+    // movements vars
     private float moveSpeed = 5;
 
+    // camera vars
     private float cameraSens = 10;
     private float vRot = 0;
 
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        gm = FindObjectOfType<GameMaster>();
         Cursor.lockState = CursorLockMode.Locked;
     }
 
@@ -41,11 +46,22 @@ public class PlayerController: MonoBehaviour
         float x = Input.GetAxis("Mouse X") * cameraSens;
         float y = Input.GetAxis("Mouse Y") * cameraSens;
 
+        // vertical camera movement
         vRot -= y;
-        vRot = Mathf.Clamp(vRot, -90, 90);
-
+        vRot = Mathf.Clamp(vRot, -90, 90); // stops flipping camera
         playerCam.transform.localRotation = Quaternion.Euler(vRot, 0, 0);
 
+        // horizontal "camera" movement (moves player)
         transform.Rotate(Vector3.up * x);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "Object") gm.isHit = true;
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (gm.isHit) gm.isHit = false;
     }
 }

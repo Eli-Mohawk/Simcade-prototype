@@ -77,6 +77,9 @@ The gameplay is where you move around obstacles like chairs or laptops to avoid 
 The goal is to survive for as long as possible before the game ends.
 
 ## Level Design
+The level design is a platform which objects rise up to the sky and you have to dodge them in order to not go up.
+
+If you go up far enough, the game is over.
 
 ## Game Updates
 - **December 2** Eli: Added a basic movement,camera, score, and gravity system.

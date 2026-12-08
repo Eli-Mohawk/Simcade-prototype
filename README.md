@@ -12,6 +12,43 @@ Using the Wasd keys and dodging the obstacles is the main game mechanic because 
 
 ## Metrics Research and References
 
+### 1. Transportation
+
+#### References
+- Car weight: 1,000 to 5,000 kg (Source: [Capital One – How Much Does a Car Weigh?](https://www.capitalone.com/cars/learn/finding-the-right-car/how-much-does-a-car-weigh/1248))
+- Transport Truck Weight: 4,500 to 11,800kg (Source: [IRU – How Much Does a Transport Truck Weigh?](https://www.iru.org/what-we-do/facilitating-trade-and-transit/different-types-freight-transport/how-much-does-transport-truck-weigh))
+
+### 2. Technology
+
+#### References
+- Laptop Weight: 0.91 to 2.72 kgs (Source: [Laptop – HP](https://www.hp.com/us-en/tech-takes/laptops/glossary/weight.html))
+
+### Nature
+- Mature oak tree: approximately 4–5 tons (3,629–4,536 kg).
+- Pine tree: approximately 1–2 tons (907–1,814 kg).
+- Maple tree: approximately 3–4 tons (2,722–3,629 kg).
+
+#### References
+(Source: [My Earth Garden – How Much Does a Tree Weigh? Explained Simply](https://www.myearthgarden.com/how-much-does-a-tree-weigh-explained-simply/))
+
+### Equipment and Storage
+
+- Metal Locker Weight: 22.68 kg
+- Wooden Crate Weight: 1,540 to 1,660 kg
+- Propane Tank Weight: 136.98 to 797.43 kg
+- Playground Weight: 855 kg
+
+#### References
+
+- [Metal Locker – Lockers.com](https://www.lockers.com/12-inch-wide-single-tier-standard-metal-locker-1-wide-5-feet-high-15-inches-deep/)
+- [Wooden Crate – Crate N Pack Solutions](https://cratenpacksolutions.com.au/the-wooden-crate-calculator/)
+- [Propane Tank – Economy Propane](https://www.economy-propane.com/propane-tank-sizes-and-dimensions/)
+- [Playground – Rainbow Play Systems](https://www.rainbowplay.com/clubhouse/rainbow-clubhouse-pkg-iv-loaded/)
+
+#### General Weight References
+- [Merseyside WDA – Average Weights](https://www.merseysidewda.gov.uk/average-weights/)
+
+
 ## Objective Statement
 Testing to see if an inverse gravity scene would be fun, where instead of dodging objects as you're falling downwards, you're dodging objects as they're being pulled towards you
 

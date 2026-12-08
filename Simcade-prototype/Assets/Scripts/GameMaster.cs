@@ -7,7 +7,7 @@ public class GameMaster : MonoBehaviour
 {
     // variables for object gravity
     private GameObject[] objects;
-    private float gravity = 4.7f;
+    private float gravity = 250f;
 
     // variables for the scoring system
     [SerializeField] private TextMeshProUGUI scoreUI;

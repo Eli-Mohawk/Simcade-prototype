@@ -55,7 +55,7 @@ public class GameMaster : MonoBehaviour
         ScoreSystem();
     }
 
-    private void ObjectGravity()
+    public void ObjectGravity()
     {
         // makes all objects tagged with "Object" have the new gravity
         foreach (GameObject obj in objects)
@@ -65,7 +65,7 @@ public class GameMaster : MonoBehaviour
             if (rb != null)
             {
                 rb.useGravity = false;
-                rb.AddForce(Vector3.up * gravity);
+                rb.AddForce(((Vector3.up * gravity) * rb.mass) * (rb.mass * 0.001f));
             }
         }
     }

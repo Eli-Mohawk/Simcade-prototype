@@ -7,6 +7,6 @@ public class DespawnLogic : MonoBehaviour
 {
     private void OnTriggerEnter(Collider other)
     {
-        Destroy(other.gameObject);
+        if (other != null) Destroy(other.gameObject);
     }
 }

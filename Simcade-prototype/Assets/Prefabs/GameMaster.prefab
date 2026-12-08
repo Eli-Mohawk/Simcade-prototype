@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7514099941197129898}
   - component: {fileID: 1612489625986245925}
+  - component: {fileID: 1495934836954216887}
   m_Layer: 0
   m_Name: GameMaster
   m_TagString: Untagged
@@ -47,3 +48,17 @@ MonoBehaviour:
   scoreUI: {fileID: 0}
   scoreBonusesUI: {fileID: 0}
   player: {fileID: 0}
+  isHit: 0
+--- !u!114 &1495934836954216887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4493526706185440946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddd0a4225bfe4f84a8be5d93a77b1cd9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cube: {fileID: 351532452998666286, guid: 36295f6a094027b4b8c81f9fc5d36101, type: 3}

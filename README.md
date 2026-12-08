@@ -47,7 +47,7 @@ The goal is to survive for as long as possible before the game ends.
   
 - **Unity Version:** 2022.3.62f2
 
-## Asset/Citations
+## Assets
 - Laptop
 - Wooden Crate
 - Chairs/Table
@@ -57,3 +57,14 @@ The goal is to survive for as long as possible before the game ends.
 - Truck
 - Gas Station
 - Apartment Building
+
+## Citations/Sources
+- [The Wooden Crate Calculator](https://cratenpacksolutions.com.au/the-wooden-crate-calculator/)
+- [HP – What Is Laptop Weight?](https://www.hp.com/us-en/tech-takes/laptops/glossary/weight.html)
+- [Lockers.com – 12-Inch-Wide Single-Tier Standard Metal Locker](https://www.lockers.com/12-inch-wide-single-tier-standard-metal-locker-1-wide-5-feet-high-15-inches-deep/)
+- [Rainbow Play Systems – Rainbow Clubhouse Pkg IV Loaded](https://www.rainbowplay.com/clubhouse/rainbow-clubhouse-pkg-iv-loaded/)
+- [IRU – How Much Does a Transport Truck Weigh?](https://www.iru.org/what-we-do/facilitating-trade-and-transit/different-types-freight-transport/how-much-does-transport-truck-weigh)
+- [Capital One – How Much Does a Car Weigh?](https://www.capitalone.com/cars/learn/finding-the-right-car/how-much-does-a-car-weigh/1248)
+- [My Earth Garden – How Much Does a Tree Weigh? Explained Simply](https://www.myearthgarden.com/how-much-does-a-tree-weigh-explained-simply/)
+- [Merseyside WDA – Average Weights](https://www.merseysidewda.gov.uk/average-weights/)
+- [Economy Propane – Propane Tank Sizes and Dimensions](https://www.economy-propane.com/propane-tank-sizes-and-dimensions/)

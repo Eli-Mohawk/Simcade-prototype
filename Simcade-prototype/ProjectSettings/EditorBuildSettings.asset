@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/PlayTest.unity
+    guid: beb504bcf41af6c4f9b4b741526a17b3
   m_configObjects: {}

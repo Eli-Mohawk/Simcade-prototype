@@ -48,7 +48,44 @@ Using the Wasd keys and dodging the obstacles is the main game mechanic because 
 #### General Weight References
 - [Merseyside WDA – Average Weights](https://www.merseysidewda.gov.uk/average-weights/)
 
-### Playtest Feedback
+## Playtest Notes
+
+### Testing Objectives
+- Players could identify the objectives and the mechanics they used in game.
+- The controls were easy to use from what I evaluated as there wasn't any complaints against it.
+- The areas where players got confused were not knowing how the physics were incorporated into the game idea, and the impressions that players had where reaching the top could be a loss condition.
+- The feedback I got was to make the point system simpler and not seem so overbuilt, the colour palette could be improved, the suggestion that the character has gravity attached to it, mass of objects could increase, make the sides/corners feel not so safe.
+
+### Player Feedback
+
+#### What did the players enjoy?
+- Game has a cool concept
+- Point system was good but could be improved upon
+
+#### What did players find confusing?
+- not sure how the physics were incorporated into the game design/idea
+- Impressions players had was reaching the top was a loss condition
+
+
+#### What difficulties did the players encounter?
+- Start was jarring for some players so it needs a few tweaks to be better.
+- Mouse camera speed was a little too high
+- Point system wasn't working for some players
+
+
+### Observations
+- Color Palette could be improved
+- Players suggested giving the character gravity
+- Maybe making the mass of objects increase
+- Make the sides/corners not feel too safe as for it to be properly challenging
+- Players suggest that the point system might be overbuilt
+
+### Improvements
+- Improve the point system as to make it simpler and feel less overbuilt
+- Color palette can be improved
+- Character maybe has gravity applied to it
+- Mass of objects could increase
+- Make the sides/corners not feel so safe
 
 
 ## Objective Statement

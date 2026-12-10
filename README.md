@@ -23,7 +23,7 @@ Using the Wasd keys and dodging the obstacles is the main game mechanic because 
 #### References
 - Laptop Weight: 0.91 to 2.72 kgs (Source: [Laptop – HP](https://www.hp.com/us-en/tech-takes/laptops/glossary/weight.html))
 
-### Nature
+### 3. Nature
 - Mature oak tree: approximately 4–5 tons (3,629–4,536 kg).
 - Pine tree: approximately 1–2 tons (907–1,814 kg).
 - Maple tree: approximately 3–4 tons (2,722–3,629 kg).
@@ -31,7 +31,7 @@ Using the Wasd keys and dodging the obstacles is the main game mechanic because 
 #### References
 (Source: [My Earth Garden – How Much Does a Tree Weigh? Explained Simply](https://www.myearthgarden.com/how-much-does-a-tree-weigh-explained-simply/))
 
-### Equipment and Storage
+### 4. Equipment and Storage
 
 - Metal Locker Weight: 22.68 kg
 - Wooden Crate Weight: 1,540 to 1,660 kg
@@ -45,7 +45,7 @@ Using the Wasd keys and dodging the obstacles is the main game mechanic because 
 - [Propane Tank – Economy Propane](https://www.economy-propane.com/propane-tank-sizes-and-dimensions/)
 - [Playground – Rainbow Play Systems](https://www.rainbowplay.com/clubhouse/rainbow-clubhouse-pkg-iv-loaded/)
 
-#### General Weight References
+#### 5. General Weight References
 - [Merseyside WDA – Average Weights](https://www.merseysidewda.gov.uk/average-weights/)
 
 ## Playtest Notes
@@ -119,7 +119,9 @@ The level design is a platform which objects rise up to the sky and you have to 
 If you go up far enough, the game is over.
 
 ## Game Updates
-- **December 2** Eli: Added a basic movement,camera, score, and gravity system.
+- **December 2:** Added a basic movement,camera, score, and gravity system.
+- **December 3:** Added a black hole that you get closer to if the player is caught behind an object and a list of assets planned to implement
+- **December 7:** Got the side camera working, added materials to the player and the scene and to have objects rotate, turned gravity up to account for the mass of objects.
 
 ## Game Engine
 - **Engine:** Unity

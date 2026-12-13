@@ -6,10 +6,6 @@ using UnityEngine;
 
 public class GameMaster : MonoBehaviour
 {
-    // variables for object gravity
-    private GameObject[] objects;
-    private float gravity = 4.5f;
-
     #region ScoreVariables
     // components
     [SerializeField] private TextMeshProUGUI scoreUI;
@@ -40,34 +36,9 @@ public class GameMaster : MonoBehaviour
     public bool isHit;
     #endregion
 
-    void Start()
-    {
-        objects = GameObject.FindGameObjectsWithTag("Object");
-    }
-
-    void FixedUpdate()
-    {
-        ObjectGravity();
-    }
-
     private void Update()
     {
         ScoreSystem();
-    }
-
-    public void ObjectGravity()
-    {
-        // makes all objects tagged with "Object" have the new gravity
-        foreach (GameObject obj in objects)
-        {
-            Rigidbody rb = obj.GetComponent<Rigidbody>();
-
-            if (rb != null)
-            {
-                rb.useGravity = false;
-                rb.AddForce(((Vector3.up * gravity) * rb.mass) * (rb.mass * 0.001f));
-            }
-        }
     }
 
     private void ScoreSystem()

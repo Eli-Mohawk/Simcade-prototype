@@ -16,7 +16,7 @@ public class PlayerController: MonoBehaviour
 
     // camera vars
     private float cameraSens = 10;
-    private float vRot = 0;
+    private float vRot = 90;
 
     void Start()
     {

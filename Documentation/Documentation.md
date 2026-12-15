@@ -6,9 +6,15 @@
 Using the WASD keys to dodge the obstacles as you are pulled to the top of the screen.
 
 ## The Design Rationale
-This Simcade Prototype is designed around using the WASD keys to navigate around obstacles to survive for as long as possible. The obstacles naturally get more bigger as it procedurally generates more as you survive over time until you hit the top of the screen.
+The current Simcade prototype could be expanded into a larger survival-based game that builds upon its existing obstacle-dodging mechanics. Players would continue using the WASD keys to navigate through increasingly challenging environments while attempting to survive for as long as possible.
 
-Using the Wasd keys and dodging the obstacles is the main game mechanic because players will need to judge where to move because if they are hit, they get pushed closer to the top of the screen.
+In a full game, this concept could be expanded through multiple levels or environments, each introducing different obstacle types, movement challenges, and difficulty variations. As players progress, obstacles could become larger, more frequent, and more difficult to avoid through procedural generation.
+
+The existing mechanic of being pushed closer to the top of the screen when hit could also be developed further. For example, additional environmental hazards or increasingly complex obstacle patterns could create greater pressure on players to make strategic movement decisions.
+
+Additional features could include a scoring system, maybe could include unlockable environments, and different modes to encourage replayability and give players more reasons to continue playing.
+
+Ultimately, the prototype's core mechanic of navigating around obstacles to survive could serve as the foundation for a larger game focused on progressively increasing difficulty, player reaction, and survival. Using the Wasd keys and dodging the obstacles is the main game mechanic because players will need to judge where to move because if they are hit, they get pushed closer to the top of the screen.
 
 ## Metrics Research and References
 

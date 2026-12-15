@@ -122,6 +122,7 @@ If you go up far enough, the game is over.
 - **December 2:** Added a basic movement,camera, score, and gravity system.
 - **December 3:** Added a black hole that you get closer to if the player is caught behind an object and a list of assets planned to implement
 - **December 7:** Got the side camera working, added materials to the player and the scene and to have objects rotate, turned gravity up to account for the mass of objects.
+- **December 14:** Part of object spawning got installed.
 
 ## Game Engine
 - **Engine:** Unity

@@ -20,7 +20,6 @@ public class SpawnBehavior : MonoBehaviour
     // object variables
     private int obNum;
     private int value;
-    private float spawnWeight;
 
     // player targeting variables
     private float targetCD;
@@ -106,7 +105,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Laptop()
     {
         value = 10;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -115,7 +113,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Crate()
     {
         value = 30;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -124,7 +121,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Table()
     {
         value = 50;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -133,7 +129,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Locker()
     {
         value = 100;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -142,7 +137,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Car()
     {
         value = 250;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -150,7 +144,6 @@ public class SpawnBehavior : MonoBehaviour
     private void GasTank()
     {
         value = 500;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -159,7 +152,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Tree()
     {
         value = 1500;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -168,7 +160,6 @@ public class SpawnBehavior : MonoBehaviour
     private void Truck()
     {
         value = 2000;
-        spawnWeight = 0;
         if (credits < value) return;
 
         ObjectCore();
@@ -176,8 +167,7 @@ public class SpawnBehavior : MonoBehaviour
 
     private void Playground()
     {
-        value = 5000;
-        spawnWeight = 0;
+        value = 3000;
         if (credits < value) return;
 
         ObjectCore();

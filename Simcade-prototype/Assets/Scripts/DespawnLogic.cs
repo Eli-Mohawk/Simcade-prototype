@@ -13,7 +13,7 @@ public class DespawnLogic : MonoBehaviour
         if (other != null)
         {
             Destroy(other.gameObject);
-            gm.isScore = false;
         }
+        if (other.gameObject.tag == "Player") gm.isScore = false;
     }
 }

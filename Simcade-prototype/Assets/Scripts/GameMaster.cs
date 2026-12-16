@@ -42,6 +42,8 @@ public class GameMaster : MonoBehaviour
 
     private void ScoreSystem()
     {
+        timeAliveClock += Time.deltaTime;
+
         // adds to the score multiplier every # seconds alive
         if (timeAliveClock >= 10)
         {

@@ -126,9 +126,10 @@ If you go up far enough, the game is over.
 
 ## Game Updates
 - **December 2:** Added a basic movement,camera, score, and gravity system.
-- **December 3:** Added a black hole that you get closer to if the player is caught behind an object and a list of assets planned to implement
-- **December 7:** Got the side camera working, added materials to the player and the scene and to have objects rotate, turned gravity up to account for the mass of objects.
-- **December 13:** Part of object spawning got installed.
+- **December 3:** Added a black hole that you get closer to if the player is caught behind an object and found a list of assets that were planned for us to use and to implement.
+- **December 7:** Got the side camera working as well a border asset to seperate the side camera from the main game view, added materials to the player and the scene and to have objects rotate, turned gravity up to account for the mass of objects.
+- **December 13:** Part of object spawning got installed. Updated the side camera to make it function better on the main branch and changed some materials around too.
+- **December 17:** Recorded the Designer Commentary video with a small description and updated the final release to have a small description and the video.
 
 ## Game Engine
 - **Engine:** Unity
